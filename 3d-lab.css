@@ -1,0 +1,25 @@
+body.game{--bg:#07122a;--tx:#e6f1ff;--sec:#8fa9cf;--card:#0c1d3d;--bd:#17335f;background:#07122a;overflow:hidden}
+body.game header.nav{background:rgba(7,18,42,.92);box-shadow:0 1px 24px rgba(0,160,255,.15)}body.game footer{display:none}
+#w{position:relative;height:calc(100vh - 57px);min-height:460px;overflow:hidden;user-select:none}#w canvas{display:block;width:100%;height:100%;touch-action:none}#w>div{position:absolute;z-index:3}
+.pn{background:rgba(10,29,64,.86);border:1px solid #1b4a8a;border-radius:14px;padding:11px;font-size:13px;box-shadow:0 0 22px rgba(30,167,255,.18)}
+#lc{top:10px;left:10px;width:290px;max-height:55%;overflow:auto}#lc h3{margin:0 0 4px;font-size:16px;color:#1EA7FF}#lc .ob{background:#F36B3B;color:#fff;border-radius:10px;padding:6px 10px;margin:6px 0}#lc li,#lc small{color:var(--sec)}#lc li.d{color:#7be0a8;text-decoration:line-through}#lc ul{margin:4px 0;padding-left:16px}
+.pb{height:8px;border-radius:99px;background:#081730;overflow:hidden;margin:6px 0}.pb i{display:block;height:100%;background:linear-gradient(90deg,#1EA7FF,#F36B3B);transition:width .4s}
+#sc{top:10px;right:10px;text-align:right}#sc b{font-size:22px;color:#1EA7FF;display:block}
+#ic{top:150px;right:10px;width:260px;display:none}#ic h4{margin:0 0 4px;color:#F36B3B}#ic small{color:var(--sec)}
+#pr{bottom:92px;left:50%;transform:translateX(-50%);background:rgba(10,29,64,.9);border:1px solid #1EA7FF;border-radius:99px;padding:7px 16px;font-size:14px;display:none;text-align:center;max-width:92%}
+#inv{bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px}#inv div{width:96px;height:68px;border:2px solid #1b4a8a;border-radius:12px;background:rgba(10,29,64,.88);font-size:11px;text-align:center;padding:5px;display:flex;flex-direction:column;justify-content:center;transition:.2s}#inv div.on{border-color:#F36B3B;box-shadow:0 0 14px #F36B3B}#inv small{color:var(--sec)}
+#gg{right:10px;bottom:90px;width:200px;display:none}#gg .t{font:700 34px/1 ui-monospace,monospace;color:#1EA7FF;text-shadow:0 0 14px #1EA7FF}
+#bt{top:10px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
+#w button{font:inherit;font-size:13px;color:var(--tx);background:rgba(10,33,70,.95);border:1px solid #1b4a8a;border-radius:10px;padding:7px 11px;cursor:pointer}#w button:hover{border-color:#1EA7FF}#w button.go{background:#F36B3B;border-color:#F36B3B;color:#fff}
+#wr{top:60px;left:50%;transform:translateX(-50%);background:#8a1f14;color:#fff;border-radius:12px;padding:9px 15px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;max-width:90%;text-align:center}#wr.on{opacity:1}
+#ms{top:100px;left:50%;transform:translateX(-50%);font-size:24px;font-weight:800;color:#7be0a8;text-shadow:0 0 18px #22dd88;opacity:0;transition:.5s;pointer-events:none;text-align:center}#ms.on{opacity:1}
+.ov{inset:0;display:none;align-items:center;justify-content:center;background:rgba(3,10,26,.82);backdrop-filter:blur(6px);z-index:6!important}.ov.on{display:flex}
+.ov .box{text-align:center;padding:22px;border:1px solid #1EA7FF;border-radius:20px;background:#0c1d3d;box-shadow:0 0 40px rgba(30,167,255,.3);max-width:94%;max-height:92%;overflow:auto;width:460px}.ov .box button{display:block;width:100%;margin:5px 0;text-align:left}.ov .box button.c{display:inline-block;width:auto}.st{font-size:34px;color:#F36B3B}.ov h2{margin:0 0 8px}.ov small{color:var(--sec)}
+.ach{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.ach span{font-size:12px;border:1px solid var(--bd);border-radius:99px;padding:3px 10px;opacity:.4}.ach .got{opacity:1;border-color:#F36B3B;color:#ffb494}
+#js,#tb{display:none}.touch #js{display:block;left:14px;bottom:90px;width:120px;height:120px;border-radius:50%;background:rgba(30,167,255,.15);border:2px solid #1EA7FF}.touch #js i{position:absolute;left:40px;top:40px;width:40px;height:40px;border-radius:50%;background:#1EA7FF}
+.touch #tb{display:grid;right:10px;bottom:150px;grid-template-columns:repeat(3,48px);gap:6px}.touch #tb button{padding:10px 0;text-align:center}.touch #gg{bottom:300px}.touch #lc{width:190px;max-height:35%}.touch #ic{top:auto;bottom:230px;width:200px}
+@media(max-width:800px){#lc{width:180px;font-size:12px}#inv div{width:78px;height:56px}#pr{bottom:84px;font-size:12px}}
+
+/* v3: бірінші жақ HUD */
+#lc{top:auto;bottom:86px;left:50%;transform:translateX(-50%);width:min(560px,94%);max-height:120px;text-align:center}#lc ul{display:none}#w::after{content:'';position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 4px #000;z-index:2;pointer-events:none}.ov .box input[type=range]{width:100%;padding:0}#pr{bottom:215px}.touch #lc{bottom:210px;width:60%}
+#lc .tk{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin-top:4px}#lc .tk span{font-size:11px;border:1px solid #1b4a8a;border-radius:99px;padding:1px 8px;color:#8fa9cf}#lc .tk span.dn{color:#7be0a8;border-color:#2e8b57;background:rgba(46,139,87,.15)}.cnt{color:#F36B3B;font-weight:700}#ms{font-size:36px;letter-spacing:.06em;top:22%}

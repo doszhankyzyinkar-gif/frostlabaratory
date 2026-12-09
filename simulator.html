@@ -1,0 +1,8 @@
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Виртуалды зертхана — FROSTLAB</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/simulator.css"></head><body><main>
+<span class="tag">Симулятор</span><h1 style="font-size:48px">Виртуалды зертхана</h1>
+<div class="grid sim">
+<div class="card"><div id="ctl"></div>
+<p><button class="btn ac" id="go">Іске қосу</button> <button class="btn ghost" id="rs">Қайта бастау</button> <button class="btn ghost" id="sv">Нәтижені сақтау</button></p></div>
+<div class="card"><div class="kpi" id="kpi"></div><canvas id="ch" height="150"></canvas><div id="w"></div>
+<p class="note">Барлық мәндер — жеңілдетілген оқу моделінің есебі (нақты өлшеу емес). Қысым — салыстырмалы қатынас; нақты хладагенттің P–T байланысы қолданылмайды. COP = η·Te/(Tc−Te) (Кельвинде), η — Карно бойынша тиімділік үлесі.</p></div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script><script src="js/common.js"></script><script src="js/simulator.js"></script></body></html>

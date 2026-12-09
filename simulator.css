@@ -1,0 +1,4 @@
+.sim{grid-template-columns:340px 1fr}@media(max-width:860px){.sim{grid-template-columns:1fr}}
+.row{margin:14px 0}.row label{display:flex;justify-content:space-between;font-size:14px}.row input[type=range]{padding:0;accent-color:var(--ac)}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:16px}.kpi div{border:1px solid var(--bd);border-radius:14px;padding:12px}.kpi .big{font-size:26px}
+.note{font-size:13px;color:var(--sec);margin-top:12px}

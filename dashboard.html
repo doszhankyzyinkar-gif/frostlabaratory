@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Жеке кабинет — FROSTLAB</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<main class="dashboard">
+  <section class="dash-heading">
+    <div>
+      <span class="tag">FROSTLAB · ОҚУ ОРТАЛЫҒЫ</span>
+      <h1>Жеке кабинет</h1>
+      <p class="dash-subtitle">Оқу барысын, тәжірибе нәтижелерін және жеке профиліңізді бір жерден басқарыңыз.</p>
+    </div>
+    <a class="btn ac" href="simulator.html">Зертханаға өту <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="profile-card card">
+    <div class="profile-main">
+      <div class="av" id="av">?</div>
+      <div class="profile-copy">
+        <span class="eyebrow">СТУДЕНТ ПРОФИЛІ</span>
+        <h2 id="nm">—</h2>
+        <div class="profile-meta">
+          <span id="gr">Топ көрсетілмеген</span>
+          <span class="meta-dot">•</span>
+          <span id="rg">Тіркелген күні көрсетілмеген</span>
+        </div>
+      </div>
+    </div>
+    <div class="profile-status"><span class="status-dot"></span> Жергілікті профиль</div>
+  </section>
+
+  <section class="stats-grid" aria-label="Оқу көрсеткіштері">
+    <article class="stat-card card">
+      <span class="stat-icon">✓</span>
+      <span class="stat-label">Тақырыптық тесттер</span>
+      <strong class="stat-value" id="testsCount">0/6</strong>
+      <span class="stat-note">аяқталған тест</span>
+    </article>
+    <article class="stat-card card">
+      <span class="stat-icon">％</span>
+      <span class="stat-label">Орташа нәтиже</span>
+      <strong class="stat-value" id="avgScore">0%</strong>
+      <span class="stat-note">тест нәтижелері бойынша</span>
+    </article>
+    <article class="stat-card card">
+      <span class="stat-icon">✦</span>
+      <span class="stat-label">Жиналған ұпай</span>
+      <strong class="stat-value" id="points">0</strong>
+      <span class="stat-note">3D ойын жетістігі</span>
+    </article>
+    <article class="stat-card card">
+      <span class="stat-icon">▣</span>
+      <span class="stat-label">Практикалық жұмыс</span>
+      <strong class="stat-value" id="practiceCount">0/2</strong>
+      <span class="stat-note">орындалған тапсырма</span>
+    </article>
+  </section>
+
+  <section class="dashboard-grid">
+    <article class="card panel learning-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">НӘТИЖЕЛЕР</span><h2>Оқу статистикасы</h2></div>
+        <span class="panel-symbol">▥</span>
+      </div>
+      <div id="st" class="learning-stats"></div>
+    </article>
+
+    <article class="card panel simulator-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">СОҢҒЫ ТӘЖІРИБЕ</span><h2>Симулятор нәтижесі</h2></div>
+        <span class="panel-symbol">◉</span>
+      </div>
+      <div id="sim" class="sim-result mut">Әзірге сақталған нәтиже жоқ.</div>
+      <a class="text-link" href="simulator.html">Симуляторды ашу <span>→</span></a>
+    </article>
+
+    <article class="card panel activity-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">СОҢҒЫ ӨЗГЕРІСТЕР</span><h2>Әрекеттер тарихы</h2></div>
+        <span class="panel-symbol">↻</span>
+      </div>
+      <ul id="act" class="activity-list"><li>Әзірге әрекеттер жоқ.</li></ul>
+    </article>
+
+    <article class="card panel edit-panel">
+      <div class="panel-heading">
+        <div><span class="eyebrow">ЖЕКЕ АҚПАРАТ</span><h2>Профильді өзгерту</h2></div>
+        <span class="panel-symbol">✎</span>
+      </div>
+      <form id="profileForm" class="profile-form">
+        <label for="in_n">Аты-жөні</label>
+        <input id="in_n" placeholder="Аты-жөніңізді енгізіңіз" autocomplete="name">
+        <label for="in_g">Оқу тобы</label>
+        <input id="in_g" placeholder="Мысалы: ПО-23">
+        <button class="btn ac" id="sv" type="submit">Өзгерістерді сақтау</button>
+        <p class="form-hint" id="saveHint" aria-live="polite">Мәліметтер осы браузерде сақталады.</p>
+      </form>
+    </article>
+  </section>
+
+  <section class="danger-zone">
+    <div>
+      <strong>Оқу деректерін қалпына келтіру</strong>
+      <p>Бұл әрекет осы браузерде сақталған FROSTLAB прогресін өшіреді.</p>
+    </div>
+    <button class="btn ghost" id="rs" type="button">Прогресті тазалау</button>
+  </section>
+</main>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
